@@ -39,3 +39,12 @@ passes every check below before the user sees it. The four formulas and their sh
   clearest context, the biggest gap, their strongest proof]."
 - 0 pass: show none. Say in one line what the dump is missing (usually a specific result or a belief to push against) and
   ask one question to get it.
+
+## 3-Part Hook & Mute-First Filming Rules (OURS)
+Every drafted cell also includes a synced Visual Hook, On-Screen Top Banner, and Punch-In Beats:
+1. **Visual hook matters more than the spoken hook (3-second mute test):** Assume everyone is watching on mute with their thumb hovering to scroll. Seconds 0 to 2 must show immediate visual tension (a live before/after wipe, a highlighted terminal error, a clear visual contrast, or a fast screen proof), never a passive talking head with plain text.
+2. **On-screen top banner is a broader secondary hook, never a repeat of what you say:** Keep bottom auto-captions separate. The static top text banner (under 9 words, no question marks) frames the broader viewer pain or curiosity loop while the spoken hook delivers the hyper-specific angle. Verify less than 50% content-word overlap between the top banner and sentence 1.
+3. **Never open with a greeting, your name, or throat-clearing:** No "hey guys", no self-intro, no "today I want to talk about".
+4. **Make the hook about the viewer ("how did they know that about me?"):** On fresh accounts especially, lead with the viewer's exact secret habit or tension, not your own backstory. (For named Case Studies, put the viewer pain on the top text banner and open spoken sentence 1 on the concrete case result.)
+5. **Drop straight into the middle of the story (in media res):** Cut backstory warmups like "a few years ago", "for two years", or "I used to assume". Start right on the turn or live scene.
+6. **Restrained editing & audio-first:** Clear voice audio beats 4K video every time. Mark 2 to 3 explicit **Punch-In Beats** per script and punch in 10 to 15% ONLY on those emphasis points or punchlines.

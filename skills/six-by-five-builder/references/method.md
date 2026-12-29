@@ -88,7 +88,7 @@ Then per cell:
   two days of a week, and never on back-to-back days. With one story and few numbers, use it in three and tell it from a
   different side each time. A subtopic's two days in a week use different points from its dump. Spoken words only, 120 to
   170 words (about 45 to 60 seconds), or 60 to 90 when the dump is thin: never pad. No real example in Q3: write one draft,
-  not two, and say why. Plain words, their phrases from the dump. No brackets, no stage directions beyond one line naming
+  not two, and say why. Plain words, conversational contractions, short spoken sentences (average 10 to 15 words, max 25 words), their phrases from the dump. Drop straight into the turn with zero backstory warmups or greetings (OURS). Include a 3-part hook (0 to 2s mute-test Visual Hook, decoupled broad Top Text Banner that never repeats spoken line 1, and viewer-first Spoken Hook) plus 2 to 3 explicit Punch-In Beats per script (OURS). No brackets, no stage directions beyond one line naming
   the layout.
 
 ## 4. The day order
