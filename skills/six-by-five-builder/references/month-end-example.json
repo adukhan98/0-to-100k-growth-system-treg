@@ -1,0 +1,521 @@
+{
+ "handle": "@examplecreator",
+ "platform": "Instagram",
+ "workspace": "treg",
+ "date": "",
+ "pool": "Simulated month: invented scores, for showing how to read the grid",
+ "simulated": true,
+ "pillars": [
+  {
+   "name": "Hooks",
+   "verdict": null
+  },
+  {
+   "name": "Turning views into clients",
+   "verdict": null
+  },
+  {
+   "name": "Filming fast",
+   "verdict": {
+    "tone": "kill",
+    "label": "Kill pillar"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "pillar": 0,
+   "subtopic": "Your first sentence",
+   "outliers": null,
+   "verdict": {
+    "tone": "keep",
+    "label": "Keep"
+   }
+  },
+  {
+   "pillar": 0,
+   "subtopic": "Hooks from client calls",
+   "outliers": null,
+   "verdict": {
+    "tone": "call",
+    "label": "Your call"
+   }
+  },
+  {
+   "pillar": 1,
+   "subtopic": "The DM after the video",
+   "outliers": null,
+   "verdict": {
+    "tone": "call",
+    "label": "Murky"
+   }
+  },
+  {
+   "pillar": 1,
+   "subtopic": "Offers inside a reel",
+   "outliers": null,
+   "verdict": {
+    "tone": "kill",
+    "label": "Kill"
+   }
+  },
+  {
+   "pillar": 2,
+   "subtopic": "One-hour batch filming",
+   "outliers": null,
+   "verdict": {
+    "tone": "kill",
+    "label": "Goes with pillar"
+   }
+  },
+  {
+   "pillar": 2,
+   "subtopic": "Editing on your phone",
+   "outliers": null,
+   "verdict": {
+    "tone": "kill",
+    "label": "Goes with pillar"
+   }
+  }
+ ],
+ "cols": [
+  {
+   "format": "Listicle",
+   "group": "Facts",
+   "layout": "Office/room yap",
+   "outliers": null,
+   "verdict": null
+  },
+  {
+   "format": "Problem Solution",
+   "group": "Explanation",
+   "layout": "Office/room yap",
+   "outliers": null,
+   "verdict": null
+  },
+  {
+   "format": "Case Studies",
+   "group": "Application",
+   "layout": "Full screen hybrid",
+   "outliers": null,
+   "verdict": null
+  },
+  {
+   "format": "Personal Learning/Epiphany",
+   "group": "Stories",
+   "layout": "Car yap",
+   "outliers": null,
+   "verdict": null
+  },
+  {
+   "format": "Tutorial",
+   "group": "Explanation",
+   "layout": "Full screen hybrid",
+   "outliers": null,
+   "verdict": {
+    "tone": "ask",
+    "label": "Execution or fit?"
+   }
+  }
+ ],
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "day": 1,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for your first sentence",
+   "status": "posted",
+   "outlier": 4.2
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "day": 8,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why your first sentence isn't working for you yet",
+   "status": "posted",
+   "outlier": 12.4
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "day": 15,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Your first sentence: one founder's before and after",
+   "status": "posted",
+   "outlier": 6.5
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "day": 22,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about your first sentence",
+   "status": "posted",
+   "outlier": 0.8
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "day": 7,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Your first sentence, step by step",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "day": 14,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for hooks from client calls",
+   "status": "posted",
+   "outlier": 1.2
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "day": 2,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why hooks from client calls isn't working for you yet",
+   "status": "posted",
+   "outlier": 3.4
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "day": 9,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Hooks from client calls: one founder's before and after",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "day": 16,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about hooks from client calls",
+   "status": "posted",
+   "outlier": 1.6
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "day": 23,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Hooks from client calls, step by step",
+   "status": "posted",
+   "outlier": 0.7
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "day": 24,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for the DM after the video",
+   "status": "posted",
+   "outlier": 1.4
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "day": 21,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why the DM after the video isn't working for you yet",
+   "status": "posted",
+   "outlier": 1.8
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "day": 3,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "The DM after the video: one founder's before and after",
+   "status": "posted",
+   "outlier": 1.2
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "day": 10,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about the DM after the video",
+   "status": "posted",
+   "outlier": 1.6
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "day": 17,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "The DM after the video, step by step",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "day": 18,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for offers inside a reel",
+   "status": "posted",
+   "outlier": 0.6
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "day": 25,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why offers inside a reel isn't working for you yet",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "day": 28,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Offers inside a reel: one founder's before and after",
+   "status": "posted",
+   "outlier": 0.4
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "day": 4,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about offers inside a reel",
+   "status": "posted",
+   "outlier": 0.8
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "day": 11,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Offers inside a reel, step by step",
+   "status": "posted",
+   "outlier": 0.7
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "day": 12,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for one-hour batch filming",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "day": 19,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why one-hour batch filming isn't working for you yet",
+   "status": "posted",
+   "outlier": 0.7
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "day": 26,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "One-hour batch filming: one founder's before and after",
+   "status": "posted",
+   "outlier": 0.5
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "day": 29,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about one-hour batch filming",
+   "status": "posted",
+   "outlier": 0.8
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "day": 5,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "One-hour batch filming, step by step",
+   "status": "posted",
+   "outlier": 0.6
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "day": 6,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "3 fixes for editing on your phone",
+   "status": "posted",
+   "outlier": 0.8
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "day": 13,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Why editing on your phone isn't working for you yet",
+   "status": "posted",
+   "outlier": 0.6
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "day": 20,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Editing on your phone: one founder's before and after",
+   "status": "posted",
+   "outlier": 0.9
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "day": 27,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "What I got wrong about editing on your phone",
+   "status": "posted",
+   "outlier": 0.4
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "day": 30,
+   "source_url": null,
+   "source_handle": "simulated",
+   "source_score": null,
+   "structure": "skeleton",
+   "hook": "Editing on your phone, step by step",
+   "status": "posted",
+   "outlier": 0.7
+  }
+ ],
+ "verdicts": [
+  {
+   "tone": "kill",
+   "title": "Pillar: Filming fast. ",
+   "text": "All 10 videos under 1x (best 0.9x). Kill the pillar and go back to your research for a new one."
+  },
+  {
+   "tone": "keep",
+   "title": "Your first sentence. ",
+   "text": "3 videos at 3x or more (4.2x, 12.4x, 6.5x). Guaranteed keep for next month."
+  },
+  {
+   "tone": "call",
+   "title": "Hooks from client calls. ",
+   "text": "One video at 3x or more (3.4x), the other four under 2x. Keep it or swap it."
+  },
+  {
+   "tone": "call",
+   "title": "The DM after the video. ",
+   "text": "Above 1x but none at 3x (best 1.8x). Murky: swap it unless you have a reason to keep it."
+  },
+  {
+   "tone": "kill",
+   "title": "Offers inside a reel. ",
+   "text": "Zero videos above 1x (best 0.9x). Kill it, keep the pillar, swap in a new subtopic."
+  },
+  {
+   "tone": "ask",
+   "title": "Format: Tutorial. ",
+   "text": "No video above 1x (best 0.9x). Is it that you can't execute this format yet, or that it doesn't fit what you're good at?"
+  },
+  {
+   "tone": "staple",
+   "title": "Your first sentence x Problem Solution. ",
+   "text": "12.4x. Double down on this subtopic in this format. It might become a staple format."
+  }
+ ],
+ "spend_usd": "$0.00"
+}

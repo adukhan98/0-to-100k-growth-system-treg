@@ -9,12 +9,12 @@ install_to() {
   local target_dir="$1"
   local label="$2"
   mkdir -p "$target_dir"
-  for s in growth-system niche-interviewer unique-positioning-builder bullseye-builder topic-scanner format-finder; do
+  for s in growth-system niche-interviewer unique-positioning-builder bullseye-builder topic-scanner format-finder six-by-five-builder; do
     rm -rf "$target_dir/$s"
     cp -R "$SKILLS_SRC/$s" "$target_dir/$s"
   done
   chmod +x "$target_dir/growth-system/scripts/treg_growth.py"
-  echo "Installed all 6 skills to $label ($target_dir)"
+  echo "Installed all 7 skills to $label ($target_dir)"
   INSTALLED_ANY=1
 }
 
