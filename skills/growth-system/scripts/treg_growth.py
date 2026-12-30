@@ -198,25 +198,25 @@ def normalize_instagram_reel(item: Dict[str, Any], handle: str) -> Optional[Dict
 def normalize_tiktok_video(item: Dict[str, Any], handle: str) -> Optional[Dict[str, Any]]:
     if not isinstance(item, dict):
         return None
-    aweme_id = str(item.get("aweme_id") or item.get("id") or item.get("video_id") or "")
+    aweme_id = str(item.get("aweme_id") or item.get("post_id") or item.get("id") or item.get("video_id") or "")
     url = item.get("url") or item.get("share_url") or (f"https://www.tiktok.com/@{handle}/video/{aweme_id}" if aweme_id else "")
     if not url and not aweme_id:
         return None
     stats = item.get("statistics") or item.get("stats") or {}
-    views = safe_int(stats.get("play_count") or stats.get("playCount") or item.get("play_count") or item.get("views"))
-    likes = safe_int(stats.get("digg_count") or stats.get("diggCount") or item.get("likes"))
-    comments = safe_int(stats.get("comment_count") or stats.get("commentCount") or item.get("comments"))
-    caption = item.get("desc") or item.get("title") or item.get("caption") or ""
+    views = safe_int(stats.get("play_count") or stats.get("playCount") or stats.get("plays") or item.get("play_count") or item.get("views"))
+    likes = safe_int(stats.get("digg_count") or stats.get("diggCount") or stats.get("likes") or item.get("likes"))
+    comments = safe_int(stats.get("comment_count") or stats.get("commentCount") or stats.get("comments") or item.get("comments"))
+    caption = item.get("desc") or item.get("description") or item.get("title") or item.get("caption") or ""
     video_obj = item.get("video") if isinstance(item.get("video"), dict) else {}
-    cover = video_obj.get("cover") or video_obj.get("origin_cover") or {}
+    cover = video_obj.get("cover") or video_obj.get("origin_cover") or item.get("cover") or {}
     if isinstance(cover, dict):
         thumb = (cover.get("url_list") or [""])[0]
     elif isinstance(cover, str):
         thumb = cover
     else:
         thumb = item.get("thumbnail_url") or ""
-    published = parse_timestamp(item.get("create_time") or item.get("createTime") or item.get("published_at"))
-    duration = video_obj.get("duration") or item.get("duration")
+    published = parse_timestamp(item.get("create_time") or item.get("createTime") or item.get("created_at") or item.get("published_at"))
+    duration = video_obj.get("duration") or item.get("duration") or item.get("duration_s")
     if isinstance(duration, (int, float)) and duration > 1000:
         duration = round(duration / 1000.0, 1)
     return {
