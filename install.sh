@@ -38,6 +38,6 @@ else
   echo "treg is not installed yet."
   echo "Install + sign in with:"
   echo "  curl -fsSL https://treg.to/install.sh | sh && treg login"
-  echo "Then check balance / add credit ($5 lasts months):"
+  echo "Then check balance / add credit (\$5 lasts months):"
   echo "  treg balance && treg topup"
 fi
